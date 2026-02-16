@@ -1,0 +1,34 @@
+{
+  "os":  "Windows-10-10.0.26200-SP0",
+  "python":  "CPython 3.11.9",
+  "startedAt":  "2026-02-16T14:22:46.967064Z",
+  "program":  "-m experiments.train_darcy_base",
+  "email":  "louiserstratford@gmail.com",
+  "root":  "C:\\Users\\louis\\OneDrive\\Documents\\Refactored TTT",
+  "host":  "TheLes",
+  "executable":  "C:\\Users\\louis\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+  "cpu_count":  8,
+  "cpu_count_logical":  16,
+  "gpu":  "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "1022990741504",
+      "used":  "230879625216"
+    }
+  },
+  "memory":  {
+    "total":  "16356802560"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "memoryTotal":  "6439305216",
+      "cudaCores":  2560,
+      "architecture":  "Ada",
+      "uuid":  "GPU-2582107e-cedd-bc2c-cf64-653284f44e77"
+    }
+  ],
+  "cudaVersion":  "13.0",
+  "writerId":  "vbc2s3i6ozcpumzdg7y0oyi8qyb7w7fu"
+}

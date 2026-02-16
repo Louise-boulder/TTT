@@ -1,0 +1,31 @@
+wandb:
+  project: pde-foundation
+
+model:
+  type: fno1d
+  params:
+    modes: 64
+    width: 256
+    n_layers: 6
+    in_channels: 1
+    out_channels: 1
+
+data:
+  dataset: poisson
+  path: data/poisson_data.h5
+  split: test_zeros
+  L: 1.0
+  N: 2048
+
+shift:
+  dataset: poisson
+  bc_type: dirichlet
+  sign: standard
+  L: 1.0
+  N: 2048
+
+ttt:
+  lr: 1e-4
+  steps: 50
+  tolerance: 1e-6
+  batch_size: null
